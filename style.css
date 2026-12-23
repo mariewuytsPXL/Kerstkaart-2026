@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    font-family: Shantell Sans, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0b132b;
+}
+
+
+.sneeuw {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: -2;
+}
+
+.sneeuw span {
+    position: absolute;
+    top: -10vh;
+    color: #f4f1ea;
+    opacity: 0.7;
+    animation: sneeuwval linear infinite;
+}
+
+/* Elk vlokje een eigen plek, grootte, snelheid en vertraging */
+.sneeuw span:nth-child(1)  { left: 5%;  font-size: 3.2rem; animation-duration: 9s;  animation-delay: 0s; }
+.sneeuw span:nth-child(2)  { left: 14%; font-size: 2.8rem; animation-duration: 12s; animation-delay: 2s; }
+.sneeuw span:nth-child(3)  { left: 23%; font-size: 3rem;   animation-duration: 10s; animation-delay: 4s; }
+.sneeuw span:nth-child(4)  { left: 32%; font-size: 2.7rem; animation-duration: 14s; animation-delay: 1s; }
+.sneeuw span:nth-child(5)  { left: 41%; font-size: 3.3rem; animation-duration: 11s; animation-delay: 3s; }
+.sneeuw span:nth-child(6)  { left: 50%; font-size: 2.9rem; animation-duration: 8s;  animation-delay: 5s; }
+.sneeuw span:nth-child(7)  { left: 59%; font-size: 3.1rem; animation-duration: 13s; animation-delay: 0.5s; }
+.sneeuw span:nth-child(8)  { left: 68%; font-size: 2.8rem; animation-duration: 10s; animation-delay: 2.5s; }
+.sneeuw span:nth-child(9)  { left: 77%; font-size: 3.2rem; animation-duration: 12s; animation-delay: 4.5s; }
+.sneeuw span:nth-child(10) { left: 85%; font-size: 2.7rem; animation-duration: 9s;  animation-delay: 1.5s; }
+.sneeuw span:nth-child(11) { left: 92%; font-size: 3rem;   animation-duration: 11s; animation-delay: 3.5s; }
+.sneeuw span:nth-child(12) { left: 97%; font-size: 2.8rem; animation-duration: 15s; animation-delay: 0s; }
+.sneeuw span:nth-child(13) { left: 2%;  font-size: 2.7rem; animation-duration: 13s; animation-delay: -3s; }
+.sneeuw span:nth-child(14) { left: 9%;  font-size: 3.1rem; animation-duration: 10s; animation-delay: -7s; }
+.sneeuw span:nth-child(15) { left: 18%; font-size: 2.8rem; animation-duration: 14s; animation-delay: -2s; }
+.sneeuw span:nth-child(16) { left: 28%; font-size: 3.2rem; animation-duration: 9s;  animation-delay: -5s; }
+.sneeuw span:nth-child(17) { left: 37%; font-size: 2.7rem; animation-duration: 15s; animation-delay: -8s; }
+.sneeuw span:nth-child(18) { left: 46%; font-size: 3rem;   animation-duration: 11s; animation-delay: -1s; }
+.sneeuw span:nth-child(19) { left: 55%; font-size: 2.9rem; animation-duration: 13s; animation-delay: -6s; }
+.sneeuw span:nth-child(20) { left: 64%; font-size: 3.2rem; animation-duration: 10s; animation-delay: -4s; }
+.sneeuw span:nth-child(21) { left: 73%; font-size: 2.7rem; animation-duration: 14s; animation-delay: -9s; }
+.sneeuw span:nth-child(22) { left: 81%; font-size: 3.1rem; animation-duration: 9s;  animation-delay: -2s; }
+.sneeuw span:nth-child(23) { left: 89%; font-size: 2.8rem; animation-duration: 12s; animation-delay: -6s; }
+.sneeuw span:nth-child(24) { left: 95%; font-size: 3.3rem; animation-duration: 11s; animation-delay: -3s; }
+
+@keyframes sneeuwval {
+    0% {
+        transform: translateY(-10vh) rotate(0deg);
+    }
+    100% {
+        transform: translateY(115vh) rotate(360deg);
+    }
+}
+
+
+
+main {
+    color: #f4f1ea;
+    background-color: #d93829;
+    flex-shrink: 0;
+    width: clamp(1000px, 85vw, 1200px);
+    height: clamp(1000px, 85vw, 1200px);
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    margin: 3rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+    text-align: center;
+}
+
+.touw{
+    background-color: #FFD700;
+    color: #FFD700;
+    width: 5px;
+    height: 50%;
+    position: absolute;
+    right: 50%;
+    top: 0;
+    z-index: -1;
+}
+
+
+.tekst p {
+    margin: 0 0 0.55rem;
+    font-size: clamp(0.75rem, 3.1cqi, 3rem);
+    line-height: 1.4;
+
+}
+
+@media screen and (min-width: 1800px) {
+    main{
+        width: 1200px;
+        height: 1200px;
+        aspect-ratio: 1 / 1;
+    }
+}
